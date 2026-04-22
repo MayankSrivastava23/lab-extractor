@@ -1,0 +1,6 @@
+# Lab Extractor Dependencies
+
+anthropic>=0.96.0
+PyMuPDF>=1.24.0
+python-dotenv>=1.0.0
+pytest>=8.0.0
